@@ -56,7 +56,8 @@ translation();
 
 Right example: 
 ```cpp
-translate_text();```
+translate_text();
+```
 
 ## 2.2 Units of Measure 
 
