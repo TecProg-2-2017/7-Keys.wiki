@@ -216,7 +216,7 @@ Right example:
     if (condition) {
         return 0; 
     }
-    else (condition) {
+    else {
         return 0;
     }
 ```
