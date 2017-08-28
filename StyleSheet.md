@@ -129,18 +129,28 @@ Lines are limited to maximum number of 80 characters
 
 Wrong example:
 ```cpp
-    int Method() 
+    int Method(int q, double w, long e, short r, float money, "qwerty", Level *player_lvl) 
     {
         code code code code code code code code code code code code code code code code code code;
     }
+
+    ...
+
+    SuperLongType *enviroment = foo->bar*;
 ```
 Right example:
 ```cpp
-    int method() {
+    int method(int q, double w, long e, short r,
+               float money, "qwerty", Level *player_lvl) {
         code code code code code;
         code code code code code code code code code;
         code code;
     }
+
+    ...
+
+    SuperLongType *enviroment = foo\
+                                ->bar*;
 ```
 ## 2.7 Blank lines
 Blank lines may be used to separate groups of related functions.
