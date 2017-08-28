@@ -18,5 +18,13 @@ Should be named equal the technique.
 
 **Eg.:** applying stylesheet on boss.cpp and player.cpp, branch name: **boss.cpp_player.cpp_stylesheet**
 
+## Commits
+
+<p align = "justify">The commits should be objective, with reference to the applied technique. The developer has up to 4 commit to apply the technique.
+
+**Eg.:** writting a commit: **"Applying style sheet in player.cpp"**
+
+
+
 
 
