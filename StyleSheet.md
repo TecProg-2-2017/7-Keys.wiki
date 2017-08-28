@@ -119,7 +119,7 @@ return 1;
 
 Right example:  
 ```cpp
-    if (x = 0){
+    if (x = 0) {
         return 1;
     }
 ```
