@@ -200,6 +200,23 @@ Right exemple:
          }
      }
 ```
+## 2.9 Math Expressions
+
+Long math expressions should be broken into smaller expressions to make the code more readable and easier to understand.
+
+Wrong exemple:
+```cpp
+     long_math_expression = a * (b + c) - (y - (a * 2) + c) + ax + ay - (x * y);
+```
+Right exemple: 
+```cpp
+    double sub_expr_a = a * (b + c);
+    double sub_expr_b = y - (a * 2) + c;
+    double sub_expr_c = ax + ay - (x * y);
+    
+    long_math_expression = sub_expr_a - sub_expr_b + sub_expr_c;
+```
+
 # 3. Documentation
 ## 3.1. Comments
 
@@ -241,9 +258,9 @@ Always use parenthesis in decision structures, also in big decision structures a
 
 Wrong example:
 ```cpp
-    if (condition) {
+    if(condition) {
     return 0; 
-    }else (condition) {
+    }else(condition) {
     return 0;}
 ```
 Right example:
