@@ -1,1 +1,1 @@
-7 Keys - Técnicas de Programação 2.2017 - Professor Maurício Serrano 
+:key:  7 Keys - :computer:  Técnicas de Programação 2.2017 - :man: Professor Maurício Serrano  
