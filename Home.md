@@ -1,5 +1,5 @@
-# 7 Keys - TecProg
-![](https://raw.githubusercontent.com/wiki/TecProg-2-2017/)
+![](http://i.imgur.com/Vawq1lk.jpg)
+
 ## Team Members
 
 | Name                  | E-mail                     | Github              |
