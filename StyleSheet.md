@@ -202,7 +202,7 @@ Right exemple:
 ```
 ## 2.9 Math Expressions
 
-Long math expressions should be broken into smaller expressions to make the code more readable and easier to understand.
+Complex or long math expressions should be broken into smaller expressions to make the code more readable and easier to understand.
 
 Wrong exemple:
 ```cpp
