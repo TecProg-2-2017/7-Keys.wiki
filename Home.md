@@ -1,4 +1,4 @@
-![](http://i.imgur.com/Vawq1lk.jpg)
+![](http://i.imgur.com/Vawq1lk.jpg?1)
 
 ## Team Members
 
