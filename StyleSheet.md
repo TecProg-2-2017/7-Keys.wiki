@@ -113,7 +113,7 @@ Use 1 tab-space per indentation level.
 
 Wrong example: 
 ```cpp
-if (x=0)
+if(x=0)
 return 1;
 ```               
 
