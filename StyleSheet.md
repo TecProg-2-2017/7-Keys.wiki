@@ -109,7 +109,7 @@ Right example:
 #define NAME_CONSTANT
 ```
 ## 2.5 Indentation
-Use 1 tab-space per indentation level.
+Use 1 tab-space or 2 spaces per indentation level.
 
 Wrong example: 
 ```cpp
@@ -217,6 +217,8 @@ Right exemple:
     long_math_expression = sub_expr_a - sub_expr_b + sub_expr_c;
 ```
 
+## 2.10. Variable Names
+
 # 3. Documentation
 ## 3.1. Comments
 
@@ -319,3 +321,6 @@ Right example:
             return 0;
     }
 ```
+
+# 7. File Names
+
