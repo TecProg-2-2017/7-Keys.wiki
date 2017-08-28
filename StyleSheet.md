@@ -165,6 +165,31 @@ Right example:
         return 0;
     }
 ```
+
+## 2.8 In-code Markers
+
+Markers can be used in the following situation:
+ 
+ - Methods that were hard to read and must be revisited later for refactoring.
+
+Wrong exemple:
+```cpp
+     // Needs to be refactored
+     int huskie(int foo, int bar) {
+         for (foo = 10; foo > bar; bar++) {
+             cout << foo + bar;
+         }
+     }
+```
+Right exemple: 
+```cpp
+    // TODO: refactorate
+    int huskie(int foo, int bar) {
+         for (foo = 10; foo > bar; bar++) {
+             cout << foo + bar;
+         }
+     }
+```
 # 3. Documentation
 ## 3.1. Comments
 
