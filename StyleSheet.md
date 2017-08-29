@@ -1,49 +1,51 @@
 # Summary
 
-*1. Introduction*    
-*2. Code Layout* 
-* 2.1 Names  
-* 2.1.2 Class Names  
-* 2.1.3 Method and Function Names  
-* 2.2 Units of Measure  
-* 2.3 No Upper Case Abbreviations  
-* 2.4 #define and Macro Names  
-* 2.5 Indentation  
-* 2.6 Lines Delimitation  
-* 2.7 Blank lines  
-* 2.8 In-code Markers  
-* 2.9 Math Expressions  
-* 2.10. Variable Names  
+[*1. Introduction*](#introduction)   
+[*2. Code Layout*](#codeLayout) 
+* [ 2.1 Names](#names)  
+* [ 2.1.2 Class Names](#classNames)  
+* [ 2.1.3 Method and Function Names](#methodFunctionNames)  
+* [2.2 Units of Measure](#unitsMeasure)  
+* [2.3 No Upper Case Abbreviations](#noUpperCase)  
+* [2.4 #define and Macro Names](#introdução)  
+* [2.5 Indentation](#indentation)  
+* [2.6 Lines Delimitation](#linesDelimitation)  
+* [2.7 Blank lines](#blankLines)  
+* [2.8 In-code Markers](#inCodeMarkers)  
+* [2.9 Math Expressions](#mathExpressions)   
 
-*3. Documentation*  
+[*3. Documentation*](#documentation)    
 
-* 3.1. Comments  
+* [3.1. Comments](#comments)  
 
-*4. Control Structures*  
+[*4. Control Structures*](#controlStructures)  
 
-* 4.1. Decision Structures  
+* [4.1. Decision Structures](#decisionStructures)  
 
-*5. Complexity Management*  
+[*5. Complexity Management*](#complexityManagement)  
 
-* 5.1 Minimize Dependencies  
+* [5.1 Minimize Dependencies](#minimizeDependencies)    
 
-*6. Routines*  
+[*6. Routines*](#routines)  
 
-*7. File Names*  
+[*7. File Names*](#fileNames)  
 
  
 
-# 1. Introduction
+<h3 name="introduction"> 1. Introduction
 
 The style sheet we are using is entirely based on the coding patterns contained in [C++ Coding Standard](http://www.possibility.com/Cpp/c++_coding_standards.pdf) by Todd Hoff. It is also important to say that  
 we have decided as a team to not use every suggestion proposed by the author, meaning that we have   
 adapted some techniques to our project reality.  
 
-# 2. Code Layout
 
-## 2.1 Names
+<h3 name="codeLayout"> 2. Code Layout
 
-### 2.1.1 Variable Names
+
+<h4 name="names"> 2.1 Names
+
+
+<h5 name="variableNames"> 2.1.1 Variable Names
 
 <p align = "justify">Use variable names that make sense, it means creating a name that "fits" with the system. If the name is appropriate everything fits together naturally, relationships are clear, meaning is derivable, and reasoning from common human expectations works as expected.
 
@@ -61,7 +63,8 @@ or
 string tableName;
 ```
 
-### 2.1.2 Class Names
+
+<h5 name="classNames"> 2.1.2 Class Names
 
 <p align = "justify">Always name the class after what it purely is. Non-representative are an example of poor-thought design.Use upper case letters as word separators, lower case for the rest of a word. First character in a class name is upper case case. No underscores.
 
@@ -79,7 +82,8 @@ or
 class MagePower;
 ```
 
-### 2.1.3 Method and Function Names
+
+<h5 name="methodFuntionsNames"> 2.1.3 Method and Function Names
 
 <p align = "justify">Almost 100% of the time, methods and functions perform an action, so the name should make clear what it does. That means that suffixes and prefixes are sometimes useful. Use underscore character ('_') as word separators, lower case for the rest of a word. Summarizing, the GNU convention says all lower case letters with underscore as the word delimiter. 
 It is also important to align operands with delimiter's opening.
@@ -94,7 +98,8 @@ Right example:
 translate_text();
 ```
 
-## 2.2 Units of Measure 
+
+<h4 name="unitsMeasure"> 2.2 Units of Measure 
 
 <p align = "justify">If a variable represents time, weight, speed or etc, then include the unit in the name so developers can more easily spot problems.
 
@@ -108,7 +113,7 @@ Right example:
 double weight_kilogram;
 ```
 
-## 2.3 No Upper Case Abbreviations
+<h4 name="noUpperCase"> 2.3 No Upper Case Abbreviations
 
 <p align = "justify">It's best to settle on one strategy so the names are absolutely predictable, so when confronted with a situation where you could use an all upper case abbreviation instead use all lower case letters.
 
@@ -130,7 +135,7 @@ or
 int counter_errors
 ```
 
-## 2.4 #define and Macro Names
+<h4 name="defineMacroNames"> 2.4 #define and Macro Names
 
 Every '#define' and macros in all upper case and using underscore as separators.
 
@@ -143,7 +148,9 @@ Right example:
 ```cpp
 #define NAME_CONSTANT
 ```
-## 2.5 Indentation
+
+<h4 name="indentation"> 2.5 Indentation
+
 Use 1 tab-space or 2 spaces per indentation level.
 
 Wrong example: 
@@ -187,7 +194,9 @@ Right example:
     SuperLongType *enviroment = foo\
                                 ->bar*;
 ```
-## 2.7 Blank lines
+
+<h4 name="blankLines"> 2.7 Blank lines
+
 Blank lines may be used to separate groups of related functions.
 
 Wrong example: 
@@ -211,7 +220,8 @@ Right example:
     }
 ```
 
-## 2.8 In-code Markers
+
+<h4 name="inCodeMarkers"> 2.8 In-code Markers
 
 Markers can be used in the following situation:
  
@@ -235,7 +245,8 @@ Right exemple:
          }
      }
 ```
-## 2.9 Math Expressions
+
+<h4 name="mathExpressions"> 2.9 Math Expressions
 
 Complex or long math expressions should be broken into smaller expressions to make the code more readable and easier to understand.
 
@@ -252,10 +263,10 @@ Right exemple:
     long_math_expression = sub_expr_a - sub_expr_b + sub_expr_c;
 ```
 
-## 2.10. Variable Names
 
-# 3. Documentation
-## 3.1. Comments
+<h3 name="documentation"> 3. Documentation
+
+<h4 name="comments"> 3.1. Comments
 
 <p align = "justify">Consider your comments a story describing the system. At every point in your code think about what questions a programmer may have about the code. It's crucial you answer all those questions somehow, someway. This way is through commenting. Avoid non-meaningful comments.
 
@@ -289,8 +300,11 @@ Right example:
         return 0;
     }
 ```
-# 4. Control Structures
-## 4.1. Decision Structures
+
+<h3 name="controlStructures"> 4. Control Structures
+
+<h4 name="decisionStructures"> 4.1. Decision Structures
+
 Always use parenthesis in decision structures, also in big decision structures always put space between conditions. When a structure is subordinated to another, it should be indented under that structure.
 
 Wrong example:
@@ -309,8 +323,10 @@ Right example:
         return 0;
     }
 ```
-# 5. Complexity Management
-## 5.1 Minimize Dependencies
+
+<h3 name="complexityManagement"> 5. Complexity Management
+
+<h4 name="minimizeDependencies"> 5.1 Minimize Dependencies
 
 <p align = "justify">One of the most important strategies in C++ is to remove dependencies among different subsystems. Abstract base classes (ABCs) are a solid technique for dependency removal. By specifying a common interface as long as a class conforming to that interface is used it doesn't really matter what is the type of the derived type. This breaks code dependencies.
 
@@ -338,7 +354,8 @@ Right example:
         virtual void attack();
     }  
 ```
-# 6. Routines
+
+<h3 name="routines"> 6. Routines
 
 Always use standard indentation, that is every parameter in a single line.
 
