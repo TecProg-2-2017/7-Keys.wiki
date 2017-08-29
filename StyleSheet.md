@@ -1,3 +1,38 @@
+# Summary
+
+*1. Introduction*    
+*2. Code Layout* 
+* 2.1 Names  
+* 2.1.2 Class Names  
+* 2.1.3 Method and Function Names  
+* 2.2 Units of Measure  
+* 2.3 No Upper Case Abbreviations  
+* 2.4 #define and Macro Names  
+* 2.5 Indentation  
+* 2.6 Lines Delimitation  
+* 2.7 Blank lines  
+* 2.8 In-code Markers  
+* 2.9 Math Expressions  
+* 2.10. Variable Names  
+
+*3. Documentation*  
+
+* 3.1. Comments  
+
+*4. Control Structures*  
+
+* 4.1. Decision Structures  
+
+*5. Complexity Management*  
+
+* 5.1 Minimize Dependencies  
+
+*6. Routines*  
+
+*7. File Names*  
+
+ 
+
 # 1. Introduction
 
 The style sheet we are using is entirely based on the coding patterns contained in [C++ Coding Standard](http://www.possibility.com/Cpp/c++_coding_standards.pdf) by Todd Hoff. It is also important to say that  
