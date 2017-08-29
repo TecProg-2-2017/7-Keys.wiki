@@ -2,25 +2,36 @@
 
 [*1. Introduction*](#introduction)   
 [*2. Code Layout*](#codeLayout) 
-* [ 2.1 Names](#names)  
+* [ 2.1 Names](#names)
+* [ 2.1.1 File Names](#fileNames)  
 * [ 2.1.2 Class Names](#classNames)  
-* [ 2.1.3 Method and Function Names](#methodFunctionNames)  
+* [ 2.1.3 Method and Function Names](#methodFunctionNames)
+* [2.1.4 Signature of Methods](#signatureMethods)  
 * [2.2 Units of Measure](#unitsMeasure)  
 * [2.3 No Upper Case Abbreviations](#noUpperCase)  
 * [2.4 #define and Macro Names](#introdução)  
 * [2.5 Indentation](#indentation)  
-* [2.6 Lines Delimitation](#linesDelimitation)  
-* [2.7 Blank lines](#blankLines)  
+* [2.6 Lines Delimitation](#linesDelimitation)
+* [2.7 Blank Spaces](#blankSpaces)  
+* [2.7.1 Blank Lines](#blankLines) 
+* [2.7.2 Spacing in an Assignment](#spacingAssignment) 
+* [2.7.3 Spacing with pointers](#spacingPointers)
 * [2.8 In-code Markers](#inCodeMarkers)  
 * [2.9 Math Expressions](#mathExpressions)   
 
 [*3. Documentation*](#documentation)    
 
-* [3.1. Comments](#comments)  
+* [3.1 File Header](#fileHeader)
+* [3.2. Comments](#comments)  
 
 [*4. Control Structures*](#controlStructures)  
 
-* [4.1. Decision Structures](#decisionStructures)  
+* [4.1. Decision Structures](#decisionStructures)
+* [4.1.1 Identation of Decision Structures](#decisionIdentation)
+* [4.1.2 Operator Spacing](#operatorSpacing) 
+* [4.2 Loops](#loops)
+* [4.2.1 Identation of loops](#identationLoops)
+* [4.2.2 Operator Spacing](#operatorSpacingLoops) 
 
 [*5. Complexity Management*](#complexityManagement)  
 
@@ -28,24 +39,39 @@
 
 [*6. Routines*](#routines)  
 
-[*7. File Names*](#fileNames)  
+[*7. Good practices*](#goodPractices)
 
  
 
-<h3 name="introduction"> 1. Introduction
+<h1 name="introduction"> 1. Introduction
 
-The style sheet we are using is entirely based on the coding patterns contained in [C++ Coding Standard](http://www.possibility.com/Cpp/c++_coding_standards.pdf) by Todd Hoff. It is also important to say that  
-we have decided as a team to not use every suggestion proposed by the author, meaning that we have   
-adapted some techniques to our project reality.  
+The style sheet we are using is entirely based on the coding patterns contained in [C++ Coding Standard](http://www.possibility.com/Cpp/c++_coding_standards.pdf) by Todd Hoff. It is also important to say that we have decided as a team to not use every suggestion proposed by the author, meaning that we have adapted some techniques to our project reality.  
 
 
-<h3 name="codeLayout"> 2. Code Layout
+<h1 name="codeLayout"> 2. Code Layout
 
+<h2 name="names"> 2.1 Names
 
-<h4 name="names"> 2.1 Names
+<h3 name="fileNames"> 2.1.1 File Names
 
+The files should be named according to the class to be implemented. Files with .hpp extension should be named in the same way as their .cpp.
 
-<h5 name="variableNames"> 2.1.1 Variable Names
+Right example:
+```cpp
+class Person : public Object 
+
+person.hpp
+person.cpp
+```
+```cpp
+Wrong example
+
+class Person : public Object 
+
+arq1person.hpp
+arq2person.cpp
+```
+<h3 name="variableNames"> 2.1.2 Variable Names
 
 <p align = "justify">Use variable names that make sense, it means creating a name that "fits" with the system. If the name is appropriate everything fits together naturally, relationships are clear, meaning is derivable, and reasoning from common human expectations works as expected.
 
@@ -64,7 +90,7 @@ string tableName;
 ```
 
 
-<h5 name="classNames"> 2.1.2 Class Names
+<h3 name="classNames"> 2.1.3 Class Names
 
 <p align = "justify">Always name the class after what it purely is. Non-representative are an example of poor-thought design.Use upper case letters as word separators, lower case for the rest of a word. First character in a class name is upper case case. No underscores.
 
@@ -81,9 +107,7 @@ or
 ```cpp
 class MagePower;
 ```
-
-
-<h5 name="methodFuntionsNames"> 2.1.3 Method and Function Names
+<h3 name="methodFuntionsNames"> 2.1.4 Method and Function Names
 
 <p align = "justify">Almost 100% of the time, methods and functions perform an action, so the name should make clear what it does. That means that suffixes and prefixes are sometimes useful. Use underscore character ('_') as word separators, lower case for the rest of a word. Summarizing, the GNU convention says all lower case letters with underscore as the word delimiter. 
 It is also important to align operands with delimiter's opening.
@@ -97,9 +121,27 @@ Right example:
 ```cpp
 translate_text();
 ```
+<h3 name="signatureMethods"> 2.1.5 Signature of methods
 
+The methods must be formatted following the pattern with type and name signature of the method on the same line and blank space between name and parentheses. .
 
-<h4 name="unitsMeasure"> 2.2 Units of Measure 
+type name (parameters) {
+} 
+
+Right example:
+```cpp
+void play (int number_players) {
+}
+```
+```cpp
+Wrong example: 
+
+void
+play (int number_players) {
+}
+```
+
+<h2 name="unitsMeasure"> 2.2 Units of Measure 
 
 <p align = "justify">If a variable represents time, weight, speed or etc, then include the unit in the name so developers can more easily spot problems.
 
@@ -113,7 +155,7 @@ Right example:
 double weight_kilogram;
 ```
 
-<h4 name="noUpperCase"> 2.3 No Upper Case Abbreviations
+<h2 name="noUpperCase"> 2.3 No Upper Case Abbreviations
 
 <p align = "justify">It's best to settle on one strategy so the names are absolutely predictable, so when confronted with a situation where you could use an all upper case abbreviation instead use all lower case letters.
 
@@ -135,7 +177,7 @@ or
 int counter_errors
 ```
 
-<h4 name="defineMacroNames"> 2.4 #define and Macro Names
+<h2 name="defineMacroNames"> 2.4 #define and Macro Names
 
 Every '#define' and macros in all upper case and using underscore as separators.
 
@@ -149,9 +191,9 @@ Right example:
 #define NAME_CONSTANT
 ```
 
-<h4 name="indentation"> 2.5 Indentation
+<h2 name="indentation"> 2.5 Indentation
 
-Use 1 tab-space or 2 spaces per indentation level.
+Use 1 tab-space or 4 spaces per indentation level.
 
 Wrong example: 
 ```cpp
@@ -195,7 +237,9 @@ Right example:
                                 ->bar*;
 ```
 
-<h4 name="blankLines"> 2.7 Blank lines
+<h2 name="blankSpaces"> 2.7 Blank spaces
+
+<h3 name="blankLines"> 2.7.1 Blank lines
 
 Blank lines may be used to separate groups of related functions.
 
@@ -219,9 +263,36 @@ Right example:
         return 0;
     }
 ```
+<h3 name="spacingAssignment"> 2.7.2 Spacing in an assignment
 
+The assignment operator "=" must be followed by a blank space. There should be a blank space before the operator as well.
 
-<h4 name="inCodeMarkers"> 2.8 In-code Markers
+Right example:
+```cpp
+number_players = 1;
+```
+
+Wrong example:
+```cpp
+number_players=1;
+number_players =1;
+number_players= 1;
+```
+<h3 name="spacingPointers"> 2.7.3 Spacing with pointers
+
+The declaration of pointers must follow the pattern: type * name. The "*" symbol should be close to the variable type.
+
+Wrong example:
+```cpp
+Player *m_player;
+```
+
+Right example:
+```cpp 
+Player* m_player;
+```
+
+<h2 name="inCodeMarkers"> 2.8 In-code Markers
 
 Markers can be used in the following situation:
  
@@ -246,7 +317,7 @@ Right exemple:
      }
 ```
 
-<h4 name="mathExpressions"> 2.9 Math Expressions
+<h2 name="mathExpressions"> 2.9 Math Expressions
 
 Complex or long math expressions should be broken into smaller expressions to make the code more readable and easier to understand.
 
@@ -264,9 +335,31 @@ Right exemple:
 ```
 
 
-<h3 name="documentation"> 3. Documentation
+<h1 name="documentation"> 3. Documentation
 
-<h4 name="comments"> 3.1. Comments
+<h2 name="fileHeader"> 3.1 File Header
+
+The .cpp files must have a header at the beginning of the code, containing the file name and description of classes implemented in it.
+
+Right example:
+```cpp
+/*
+ *  File: stage.cpp 
+ *
+ *  Description:  Implementation of Stage class
+ */
+```
+Wrong example:
+```cpp
+/*
+ * Author: Fulano Silva
+ *
+ * Data: 15/05/2015
+ *
+ */
+```
+
+<h2 name="comments"> 3.2. Comments
 
 <p align = "justify">Consider your comments a story describing the system. At every point in your code think about what questions a programmer may have about the code. It's crucial you answer all those questions somehow, someway. This way is through commenting. Avoid non-meaningful comments.
 
@@ -301,9 +394,11 @@ Right example:
     }
 ```
 
-<h3 name="controlStructures"> 4. Control Structures
+<h1 name="controlStructures"> 4. Control Structures
 
-<h4 name="decisionStructures"> 4.1. Decision Structures
+<h2 name="decisionStructures"> 4.1. Decision Structures
+
+<h3 name="decisionIdentation"> 4.1.1 Indentation of decision structures
 
 Always use parenthesis in decision structures, also in big decision structures always put space between conditions. When a structure is subordinated to another, it should be indented under that structure.
 
@@ -323,10 +418,81 @@ Right example:
         return 0;
     }
 ```
+<h3 name="operatorSpacing"> 4.1.2 Operator spacing
 
-<h3 name="complexityManagement"> 5. Complexity Management
+In a control structure, there must be 1 space between conditional operators and conditions, and between the opening key.
 
-<h4 name="minimizeDependencies"> 5.1 Minimize Dependencies
+Right example:
+```cpp
+  if(id == "Pill1") {
+       m_pill = 1;
+  }
+```
+Wrong example:
+```cpp
+  if(id== "Pill1") {
+       m_pill = 1;
+  }
+
+  if(id  =="Pill1") {
+       m_pill = 1;
+  }
+
+  if(id=="Pill1") {
+      m_pill = 1;
+  }
+```
+
+<h2 name="loops"> 4.2 Loops
+
+<h3 name="identationLoops"> 4.2.1 Indentation of loops
+
+Always use parenthesis in loops, also in big loops always put space between conditions. When a structure is subordinated to another, it should be indented under that structure.
+
+Wrong example:
+```cpp
+for (auto item : items) {
+if(item->id() == "icon_pill")
+{
+```
+Right example:
+```cpp
+for (auto item : items) {
+    if(item->id() == "icon_pill") {
+       m_pill = 0;
+    }
+}
+``` 
+<h2 name="operatorSpacingLoops"> 4.2.2 Operator Spacing
+
+In a loop, there must be 1 space between conditional operators and conditions, and between the opening key.
+
+Wrong example:
+```cpp
+for (auto item:items) {
+    if(item->id()=="icon_pill") {
+       m_pill = 0;
+    }
+}
+
+for (auto item   :   items) {
+    if(item->id()   ==   "icon_pill") {
+       m_pill = 0;
+    }
+}
+```
+
+Right example:
+```cpp
+for (auto item : items) {
+    if(item->id() == "icon_pill") {
+       m_pill = 0;
+    }
+}
+```
+<h1 name="complexityManagement"> 5. Complexity Management
+
+<h2 name="minimizeDependencies"> 5.1 Minimize Dependencies
 
 <p align = "justify">One of the most important strategies in C++ is to remove dependencies among different subsystems. Abstract base classes (ABCs) are a solid technique for dependency removal. By specifying a common interface as long as a class conforming to that interface is used it doesn't really matter what is the type of the derived type. This breaks code dependencies.
 
@@ -355,7 +521,7 @@ Right example:
     }  
 ```
 
-<h3 name="routines"> 6. Routines
+<h1 name="routines"> 6. Routines
 
 Always use standard indentation, that is every parameter in a single line.
 
@@ -374,5 +540,40 @@ Right example:
     }
 ```
 
-# 7. File Names
+<h1 name="goodPractices"> 7. Good practices </h1>
 
+- **7.1 The variables must all be initialized.**
+
+Right example:
+```cpp
+int number_players = 0;
+```
+Wrong example:
+```cpp
+int number_players;
+```
+
+- **7.2 All repetition and decision structures must be enclosed in braces, even if they have only one good example:**
+
+```cpp
+Int number_players = 0;
+```
+Wrong example:
+
+```cpp
+Int number_players;
+```
+
+- **7.3 Use of keys.**
+
+Right example:
+```cpp
+If (number_players = 0) {
+Return 0;
+}
+```
+Wrong example:
+```cpp
+If (number_players = 0)
+Return 0;
+```
