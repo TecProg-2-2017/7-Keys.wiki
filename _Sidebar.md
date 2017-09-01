@@ -1,5 +1,3 @@
-#### [[Home]]
----------------------------------
-#### [[Branch and Commit Policy]]
----------------------------------
-#### [[StyleSheet]]
+- #### [[Home]]
+- #### [[Branch and Commit Policy]]
+- #### [[StyleSheet]]
