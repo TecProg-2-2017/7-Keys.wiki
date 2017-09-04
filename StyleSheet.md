@@ -68,8 +68,8 @@ Wrong example
 
 class Person : public Object 
 
-arq1person.hpp
-arq2person.cpp
+file1person.hpp
+file2person.cpp
 ```
 <h3 name="variableNames"> 2.1.2 Variable Names
 
