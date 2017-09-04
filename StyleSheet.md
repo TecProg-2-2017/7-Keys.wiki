@@ -77,16 +77,16 @@ file2person.cpp
 
 Wrong example: 
 ```cpp
-string tn;
+    string tn;
 ```
 
 Right example: 
 ```cpp
-string table_name;
+    string table_name;
 ```
 or 
 ```cpp 
-string tableName;
+    string tableName;
 ```
 
 
@@ -556,24 +556,24 @@ int number_players;
 - **7.2 All repetition and decision structures must be enclosed in braces, even if they have only one good example:**
 
 ```cpp
-Int number_players = 0;
+    int number_players = 0;
 ```
 Wrong example:
 
 ```cpp
-Int number_players;
+    int number_players;
 ```
 
 - **7.3 Use of keys.**
 
 Right example:
 ```cpp
-If (number_players = 0) {
-Return 0;
+if (number_players = 0) {
+    Return 0;
 }
 ```
 Wrong example:
 ```cpp
-If (number_players = 0)
-Return 0;
+if (number_players = 0)
+    Return 0;
 ```
